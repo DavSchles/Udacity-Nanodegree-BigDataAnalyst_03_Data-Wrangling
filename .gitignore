@@ -1,0 +1,31 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Environments ---
+.venv/
+env/
+venv/
+ENV/
+# Anaconda environment (if stored locally)
+conda-env/
+
+# --- Data & Logs ---
+# We keep raw and processed data since they are small (11MB)
+# But we ignore logs and temporary storage
+*.log
+.DS_Store
+Thumbs.db
+
+# --- Jupyter ---
+# Ignore history and temporary notebook files
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- Project Specifics ---
+config.py
+.env
+keys.txt
